@@ -1,0 +1,15 @@
+  - song title
+  - arranger(s)
+  - original artist
+  - when written (original song??)
+  - when arranged
+  - when performed
+  - quality (useable/needs work/bad)
+  - genre
+  - type (handwritten original, copy of handwritten, copy of electronic, electronic)
+  - Concert
+  - alternate name
+  - Syllables?
+  - PDF (link to file)
+  - Finale (link to file)
+  - Youtube (link to the tube)
