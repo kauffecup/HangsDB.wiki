@@ -27,7 +27,10 @@ The Hangovers Database (Sage) is a node application. For more information on nod
 
 Specifically, we're using the express framework built off of node.js
 
-  - Once node is installed, all you need to do is run `npm install -g express`
+  - Once node is installed, all you need to do is run:
+
+        npm install -g express
+        npm install -g express-generator
 
 ###Installing Forever.js
 
