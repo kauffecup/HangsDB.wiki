@@ -4,6 +4,9 @@
 
 Clone this repo
 
+        cd theparentfolder/ofwhereveryouwantthis/onyourcomputer
+        git clone https://github.com/kauffecup/HangsDB.git
+
 ##Step 2
 
 Install node, express, and forever globally. This means that it adds the correct binaries to your system's path so that you can run commands from the terminal.
