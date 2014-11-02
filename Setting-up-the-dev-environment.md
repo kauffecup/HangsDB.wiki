@@ -54,6 +54,10 @@ Now we're ready to run the application locally! cd in to the app folder and run 
 
 This will boot up a node server running on port 3000. To test it out, go to 127.0.0.1:3000 and make sure things are lookin good. If you want to get fancy you can update your hosts file so that you don't have to use that IP, but it doesn't really matter!
 
+To stop the server use:
+
+        forever stopall
+
 #Optional Steps
 
 ##Install nginx
