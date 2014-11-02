@@ -36,7 +36,9 @@ Specifically, we're using the express framework built off of node.js
 
 Forever is what we're using to run the app. It will automatically restart the node server if it detects a file change or detects that the app has crashed. This makes developing locally super easy!
 
-  - Once node is installed, all you need to do is run `npm install -g forever`
+  - Once node is installed, all you need to do is run:
+
+        npm install -g forever
 
 ##Step 3
 
