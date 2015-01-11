@@ -71,3 +71,5 @@ To stop the server use:
 ##Install nginx
 
 If you truly want your dev environment to reflect what's going down on the real server, you should install nginx. We are only using it to redirect listening on port 80 to port 3000 where the node server is running. Maybe one day I'll write some documentation here on the server config! It's really unnecessary to do this on your local environment though...
+
+the config file can be found at /etc/nginx/sites-available/hangsbox.com
