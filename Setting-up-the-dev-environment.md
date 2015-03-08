@@ -26,22 +26,19 @@ The Hangovers Database (Sage) is a node application. For more information on nod
 
   - [Here's](http://howtonode.org/how-to-install-nodejs) more info on how to install node on different OSes
 
-###Installing Express.js
+###Installing Node Globals
 
-Specifically, we're using the express framework built off of node.js
+There are three "globals" we need to run the app. "Globals" are node modules you can run from the command line. Specifically the ones we're going to use are:
 
-  - Once node is installed, all you need to do is run:
-
-        npm install -g express
-        npm install -g express-generator
-
-###Installing Forever.js
-
-Forever is what we're using to run the app. It will automatically restart the node server if it detects a file change or detects that the app has crashed. This makes developing locally super easy!
+  - Forever.js is what we're using to run the app. It will automatically restart the node server if it detects a file change or detects that the app has crashed. This makes developing locally super easy!
+  - Browserify.js builds everything needed by the client in to one js file located in app/public/js/bundle.js (this includes dependencies). It also minifies all of the non-dependency code to speed up the load time.
+  - Watchify.js watches everything loaded in by app/client/main.js and when changes to those files are made it re-browserifys it.
 
   - Once node is installed, all you need to do is run:
 
         npm install -g forever
+        npm install -g browserify
+        npm install -g watchify
 
 ##Step 3
 
@@ -58,9 +55,15 @@ Party.
 
 Now we're ready to run the application locally! cd in to the app folder and run this command:
 
-        forever start ./bin/www -w
+        npm run start
+
+or
+
+        npm run debug
 
 This will boot up a node server running on port 3000. To test it out, go to 127.0.0.1:3000 and make sure things are lookin good. If you want to get fancy you can update your hosts file so that you don't have to use that IP, but it doesn't really matter!
+
+Running `start` will load all the js files in the minified browserified bundle. Running `debug` will load them all in as separate files allowing you to use the browser's debugger to step through code much easier.
 
 To stop the server use:
 
@@ -77,4 +80,3 @@ https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysq
 https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-with-nginx-on-an-ubuntu-14-04-server
 
 the config file can be found at /etc/nginx/sites-available/hangsbox.com
-
