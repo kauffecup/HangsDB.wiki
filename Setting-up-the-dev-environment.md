@@ -34,7 +34,7 @@ There are three "globals" we need to run the app. "Globals" are node modules you
   - Browserify.js builds everything needed by the client in to one js file located in app/public/js/bundle.js (this includes dependencies). It also minifies all of the non-dependency code to speed up the load time.
   - Watchify.js watches everything loaded in by app/client/main.js and when changes to those files are made it re-browserifys it.
 
-  - Once node is installed, all you need to do is run:
+Once node is installed, all you need to do is run:
 
         npm install -g forever
         npm install -g browserify
