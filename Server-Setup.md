@@ -14,4 +14,4 @@ This allows remote connections to connect. Once this is done, give the root user
 
         mysql -u root
         mysql> GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'root';
-        mysql> FLUSH PRIVELEGES
+        mysql> FLUSH PRIVELEGES;
