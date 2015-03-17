@@ -39,6 +39,7 @@ Once node is installed, all you need to do is run:
         npm install -g forever
         npm install -g browserify
         npm install -g watchify
+        npm install -g uglify-js
 
 ##Step 3
 
