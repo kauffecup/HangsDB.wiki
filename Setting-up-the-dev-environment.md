@@ -57,6 +57,7 @@ Party.
 
 Now we're ready to run the application locally! cd in to the app folder and run this command:
 
+        npm run build
         npm run start
 
 or
@@ -65,11 +66,11 @@ or
 
 This will boot up a node server running on port 3000. To test it out, go to 127.0.0.1:3000 and make sure things are lookin good. If you want to get fancy you can update your hosts file so that you don't have to use that IP, but it doesn't really matter!
 
-Running `start` will load all the js files in the minified browserified bundle. Running `debug` will load them all in as separate files allowing you to use the browser's debugger to step through code much easier.
+Running `build` and `start` will load all the js files in the minified browserified bundle. Running `debug` will load them all in as separate files allowing you to use the browser's debugger to step through code much easier. `debug` also starts up `watchify` so that as you save changes to the code it automatically re-builds it. This way you dont have to run `stop` an `build` and `start` after every change.
 
 To stop the server use:
 
-        forever stopall
+        npm run stop
 
 #Optional Steps
 
