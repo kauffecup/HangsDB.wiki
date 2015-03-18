@@ -7,6 +7,5 @@ Here are some useful links:
   - [our deployments](https://hangovers.dploy.io/11191-HangsDB/environments/12908-Development)
       - if you need/want access let me (jon) know!
   - [digital ocean admin panel](https://cloud.digitalocean.com/droplets)
-  - [media temple admin panel](https://ac.mediatemple.net/services/manage/index.mt?
+  - [media temple admin panel](https://ac.mediatemple.net/services/manage/index.mtdomain=hangovers.com&server=441720)
   - [really great porn site](www.palimas.com)
-domain=hangovers.com&server=441720)
