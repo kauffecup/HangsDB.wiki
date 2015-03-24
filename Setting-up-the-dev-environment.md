@@ -4,8 +4,8 @@
 
 Clone this repo
 
-        cd theparentfolder/ofwhereveryouwantthis/onyourcomputer
-        git clone https://github.com/kauffecup/HangsDB.git
+    cd theparentfolder/ofwhereveryouwantthis/onyourcomputer
+    git clone https://github.com/kauffecup/HangsDB.git
 
 Now you need to make sure the directory HangsDB/app/public/js exists. This is where `browserify` will be putting the bundle. Because we are not source controlling the bundle, this directory will not be created on your filesystem.
 
@@ -37,15 +37,15 @@ There are three "globals" we need to run the app. "Globals" are node modules you
 
 Once node is installed, all you need to do is run:
 
-        npm install -g forever
-        npm install -g gulp
+    npm install -g forever
+    npm install -g gulp
 
 ##Step 3
 
 Update dependencies in the app
 
-        cd HangsDB/app
-        npm install
+    cd HangsDB/app
+    npm install
 
 We're mainting packages.json which references all of the node modules that we're using as dependencies. Running `npm install` in the app folder downloads all of these bad bois and puts them in the `app/node_modules` folder. We are not source controlling these.
 
@@ -55,12 +55,12 @@ Party.
 
 Now we're ready to run the application locally! cd in to the app folder and run this command:
 
-        npm run build
-        npm run start
+    npm run build
+    npm run start
 
 or
 
-        npm run debug
+    npm run debug
 
 This will boot up a node server running on port 3000. To test it out, go to 127.0.0.1:3000 and make sure things are lookin good. If you want to get fancy you can update your hosts file so that you don't have to use that IP, but it doesn't really matter!
 
@@ -68,7 +68,7 @@ Running `build` and `start` will load all the js files in the minified browserif
 
 To stop the server use:
 
-        npm run stop
+    npm run stop
 
 #Optional Steps
 
