@@ -72,12 +72,4 @@ To stop the server use:
 
 #Optional Steps
 
-##Install nginx
-
-If you truly want your dev environment to reflect what's going down on the real server, you should install nginx. We are only using it to redirect listening on port 80 to port 3000 where the node server is running. Maybe one day I'll write some documentation here on the server config! Until then here's a link on how to set up nginx + php and pnginx + phpmyadmin
-
-https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-14-04
-
-https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-with-nginx-on-an-ubuntu-14-04-server
-
-the config file can be found at /etc/nginx/sites-available/hangsbox.com
+If you truly want your dev environment to reflect what's going down on the real server, you can setup nginx and MySQL a la [here](./Server-Setup)
