@@ -32,17 +32,13 @@ The Hangovers Database (Sage) is a node application. For more information on nod
 
 There are three "globals" we need to run the app. "Globals" are node modules you can run from the command line. Specifically the ones we're going to use are:
 
+  - Gulp is what we'll be using for different builds and to automate certain things. For more on gulp [see here](http://gulpjs.com/)
   - Forever.js is what we're using to run the app. It will automatically restart the node server if it detects a file change or detects that the app has crashed. This makes developing locally super easy!
-  - Browserify.js builds everything needed by the client in to one js file located in app/public/js/bundle.js (this includes dependencies).
-  - Watchify.js watches everything loaded in by app/client/main.js and when changes to those files are made it re-browserifys it.
-  - Uglify-js gets piped the output of browserify's bundle.js and minifies it.
 
 Once node is installed, all you need to do is run:
 
         npm install -g forever
-        npm install -g browserify
-        npm install -g watchify
-        npm install -g uglify-js
+        npm install -g gulp
 
 ##Step 3
 
