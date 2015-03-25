@@ -7,11 +7,9 @@ Clone this repo
     cd theparentfolder/ofwhereveryouwantthis/onyourcomputer
     git clone https://github.com/kauffecup/HangsDB.git
 
-Now you need to make sure the directory HangsDB/app/public/js exists. This is where `browserify` will be putting the bundle. Because we are not source controlling the bundle, this directory will not be created on your filesystem.
-
 ##Step 2
 
-Install node, express, and forever globally. This means that it adds the correct binaries to your system's path so that you can run commands from the terminal.
+Install node, forever, and gulp globally. This means that it adds the correct binaries to your system's path so that you can run commands from the terminal.
 
 ###Installing Node.js
 
@@ -30,7 +28,7 @@ The Hangovers Database (Sage) is a node application. For more information on nod
 
 ###Installing Node Globals
 
-There are three "globals" we need to run the app. "Globals" are node modules you can run from the command line. Specifically the ones we're going to use are:
+There are two "globals" we need to run the app. "Globals" are node modules you can run from the command line. Specifically the ones we're going to use are:
 
   - Gulp is what we'll be using for different builds and to automate certain things. For more on gulp [see here](http://gulpjs.com/)
   - Forever.js is what we're using to run the app. It will automatically restart the node server if it detects a file change or detects that the app has crashed. This makes developing locally super easy!
