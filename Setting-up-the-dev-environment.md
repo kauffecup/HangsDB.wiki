@@ -28,10 +28,11 @@ The Hangovers Database (Sage) is a node application. For more information on nod
 
 ###Installing Node Globals
 
-There are two "globals" we need to run the app. "Globals" are node modules you can run from the command line. Specifically the ones we're going to use are:
+There are two (optionally three) "globals" we need to run the app. "Globals" are node modules you can run from the command line. Specifically the ones we're going to use are:
 
-  - Gulp is what we'll be using for different builds and to automate certain things. For more on gulp [see here](http://gulpjs.com/)
-  - Forever.js is what we're using to run the app. It will automatically restart the node server if it detects a file change or detects that the app has crashed. This makes developing locally super easy!
+  - [Gulp](http://gulpjs.com/) is what we'll be using for different builds and to automate certain things.
+  - Forever.js is what we're using to run the app in production. It will automatically restart the node server if it detects a file change or detects that the app has crashed.
+  - [Node Inspector](https://github.com/node-inspector/node-inspector) is what you want to use if you're developing server codez. Kicking off the app with `npm-debug ./bin/www` links the chrome dev tools to the server code. The chrome dev tools are awesome.
 
 Once node is installed, all you need to do is run:
 
