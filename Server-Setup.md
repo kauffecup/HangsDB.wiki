@@ -51,6 +51,7 @@ Here's the file:
       listen 80;
       server_name db.hangovers.com 104.131.180.221;
       access_log /var/log/nginx/hangsbox.log;
+      client_max_body_size 200M;
 
       # allow php index files to be served when a directory is requested
       root /usr/share/nginx/html;
